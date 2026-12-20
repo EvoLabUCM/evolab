@@ -16,10 +16,10 @@ const principalInvestigator = {
 
 // Lab Manager
 const labManager = {
-  name: "Pranav Yadav",
+  name: "Jasmine Kaur",
   role: "Lab Manager",
-  image: "/images/people/Pranav.jpg",
-  portfolioUrl: "http://pranu.dev"
+  image: "/images/people/Jasmine.jpeg",
+  portfolioUrl: "https://www.linkedin.com/in/jasmine-kaur-ucm/"
 }
 
 // Graduate Students
@@ -36,7 +36,6 @@ const undergraduateResearchers = [
   { name: "Amanda Hicks", role: "Undergraduate Research Assistant", image: "/images/people/Amanda.jpg", portfolioUrl: "https://www.linkedin.com/in/amanda-hicks-0433b4434/" },
   { name: "Jayden Connolly", role: "Undergraduate Research Assistant", image: "/images/placeholder.png" },
   { name: "Jie Ru Chua", role: "Undergraduate Research Assistant", image: "/images/placeholder.png" },
-  { name: "Jasmine Kaur", role: "Undergraduate Research Assistant", image: "/images/people/Jasmine.jpeg", portfolioUrl: "https://www.linkedin.com/in/jasmine-kaur-ucm/" },
   { name: "Ananya Narra", role: "Undergraduate Research Assistant", image: "/images/people/Ananya.jpeg" },
   { name: "Sofia Langer-Osuna", role: "Undergraduate Research Assistant", image: "/images/people/Sofia.jpg", portfolioUrl: "https://github.com/slangerosuna" },
   { name: "Kai Patel", role: "Undergraduate Research Assistant", image: "/images/people/Kai.jpg" },
@@ -44,6 +43,7 @@ const undergraduateResearchers = [
 
 // Previous Members — listed by name and the role they held, no photos
 const previousMembers = [
+  { name: "Pranav Yadav", role: "Lab Manager" },
   { name: "Kahilan Skiba", role: "Lab Manager" },
   { name: "Daniel", role: "Graduate Student" },
   { name: 'Isabel "Vic" Chen', role: "Lab Manager" },
@@ -69,13 +69,13 @@ export default function PeoplePage() {
                 Meet the researchers and scientists driving innovation in human-AI interaction studies
               </p>
             </div>
-            <div className="relative aspect-[4/3] w-full max-w-xl overflow-hidden rounded-xl border-2 border-[#2d3871] shadow-[6px_6px_0_0_#ffce42] md:ml-auto">
+            <div className="relative aspect-[4272/4247] w-full max-w-xl overflow-hidden rounded-xl border-2 border-[#2d3871] shadow-[6px_6px_0_0_#ffce42] md:ml-auto">
               <Image
-                src={withBasePath("/images/Lab_Tabling.jpeg")}
-                alt="Lab members operating our Go2 and Bunker robots at the UCM Cognitive Science outreach table during Bobcat Day 2025"
+                src={withBasePath("/images/Lab_Photo_Fall2026.jpeg")}
+                alt="EvoLab members, Fall 2026 lab photo"
                 fill
                 sizes="(min-width: 768px) 50vw, 100vw"
-                className="object-cover"
+                className="object-contain"
                 priority
               />
             </div>
