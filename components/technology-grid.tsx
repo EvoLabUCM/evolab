@@ -46,8 +46,7 @@ const technology = [
     subtitle: "fNIRS",
     description:
      "This non-invasive brain imaging technique measures local blood oxygen changes in the brain to track neural activity. We use fNIRS to assess neural correlates of overreliance on AI.",
-    image:
-      "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/FNir%20Cap.jpg-Wg80HaqSAeoAHp5xVTEgGrZoYI4Bpk.jpeg",
+    image: "/images/fNIRS.jpg",
     alt: "An fNIRS neuroimaging cap used to record neural activity during experiments",
   },
   {
