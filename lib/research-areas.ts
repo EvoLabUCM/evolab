@@ -17,13 +17,13 @@ export const primaryResearchAreas: ResearchArea[] = [
   },
   {
     title: "Anthropomorphism and Social Psychology",
-    description: "How does humanlike appearance shape perceptions of AI?",
+    description: "How does humanlike appearance and/or behavior shape overreliance on AI?",
     icon: Heart,
     href: "/research/emotion",
   },
   {
     title: "Social Emotions",
-    description: "How vulnerable are we to social and emotional manipulation by AI companies?",
+    description: "How vulnerable are we to social and emotional manipulation by AI?",
     icon: HeartHandshake,
     href: "/research/social-connection",
   },
