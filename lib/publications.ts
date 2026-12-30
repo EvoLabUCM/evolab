@@ -6,6 +6,12 @@ export const researchCategories = {
     publications: [
       {
         citation:
+          "Holbrook, C., Wagner, A. R., Holman, D., Marghetis, T., Surendran, V. Sheeran, B., Lucas, G., Huang, S. Y. Y., Skiba, K., Spazak, S. (2026). Catastrophic overtrust in unreliable robots. Computers in Human Behavior: Artificial Humans.",
+        link: "https://www.sciencedirect.com/science/article/pii/S2949882126001763",
+        year: 2025,
+      },
+      {
+        citation:
           "Holbrook, C., Krishnamurthy, U., Maglio, P., & Wagner, A. R. (2025). Physical anthropomorphism (but not gender presentation) influences trust in household robots. Computers in Human Behavior: Artificial Humans, 3.",
         link: "https://doi.org/10.1016/j.chbah.2024.100114",
         year: 2025,
