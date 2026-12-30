@@ -7,13 +7,13 @@ export const researchCategories = {
       {
         citation:
           "Wagner, A. R., & Holbrook, C. (in press). Trust and social affiliation may influence evacuee decisions during robot-guided evacuation. In A. Perry, C. Cameron (Eds.), Empathy and AI: Challenges, Advances and Ethical Considerations. Cambridge: Cambridge University Press.",
-        year: 2025,
+        year: 2027,
       },
       {
         citation:
           "Holbrook, C., Wagner, A. R., Holman, D., Marghetis, T., Surendran, V. Sheeran, B., Lucas, G., Huang, S. Y. Y., Skiba, K., Spazak, S. (2026). Catastrophic overtrust in unreliable robots. Computers in Human Behavior: Artificial Humans.",
         link: "https://www.sciencedirect.com/science/article/pii/S2949882126001763",
-        year: 2025,
+        year: 2026,
       },
       {
         citation:
